@@ -1,0 +1,23 @@
+# Python cache files (Auto-generated, no need to upload)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (If you or anyone else creates one later)
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS generated files (Hidden system files)
+.DS_Store
+Thumbs.db
+
+# IDE specific files (VS Code settings)
+.vscode/
+.idea/
+
+# Note: We are deliberately NOT ignoring your .pickle, .json, or .csv files 
+# because you want recruiters/users to be able to clone and run your app immediately!
